@@ -1,1 +1,27 @@
+.bg-info{
+    background-color: #EFEBCE !important;
+}
 
+.btn{
+    background-color: #bb8588 !important;
+    border: #bb8588;
+    color: #D6CE93
+}
+.navbar-brand{
+    font-family: 'Merriweather';
+}
+
+.nav-link{
+    color: #A3A380;
+}
+
+.display-5 .fw-bold{
+    background-color: #EFEBCE;
+    color: #A3A380;
+}
+
+body{
+    font-size: 2.25rem;
+    color: #EFEBCE;
+    background-color: #bb8588;
+}
